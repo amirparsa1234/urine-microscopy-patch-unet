@@ -1,0 +1,11 @@
+data/
+runs/
+.venv/
+.ipynb_checkpoints/
+__pycache__/
+*.tif
+*.tiff
+*.h5
+*.ckpt*
+.env
+.DS_Store
